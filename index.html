@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jake Sadie</title>
+    <meta
+      name="description"
+      content="The personal homepage of Jake Sadie, with links to web apps, tools, and experiments."
+    />
+    <meta property="og:title" content="Jake Sadie" />
+    <meta
+      property="og:description"
+      content="Personal website and project launcher for web apps, tools, and experiments."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jakesadie.com/" />
+    <meta name="theme-color" content="#12251f" />
+    <link rel="canonical" href="https://jakesadie.com/" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header" aria-label="Primary">
+        <a class="brand" href="/" aria-label="Jake Sadie home">
+          <span class="brand-mark" aria-hidden="true">JS</span>
+          <span>Jake Sadie</span>
+        </a>
+        <nav class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="mailto:hello@jakesadie.com">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow">Personal site and project hub</p>
+            <h1 id="hero-title">A home base for the useful things I build.</h1>
+            <p class="hero-text">
+              This is the front door for my personal web apps, small tools, and
+              experiments. Some are public, some are private, and all of them
+              get their own space to grow.
+            </p>
+            <div class="hero-actions" aria-label="Featured links">
+              <a class="button primary" href="#projects">View projects</a>
+              <a class="button secondary" href="https://challenge.jakesadie.com">
+                Open Challenge Tracker
+              </a>
+            </div>
+          </div>
+
+          <div class="status-panel" aria-label="Site status">
+            <div class="panel-topline">
+              <span>Project map</span>
+              <span>2026</span>
+            </div>
+            <div class="map-list">
+              <a class="map-item active" href="https://jakesadie.com">
+                <span class="dot"></span>
+                <span>
+                  <strong>jakesadie.com</strong>
+                  <small>Homepage</small>
+                </span>
+              </a>
+              <a class="map-item" href="https://challenge.jakesadie.com">
+                <span class="dot amber"></span>
+                <span>
+                  <strong>challenge.jakesadie.com</strong>
+                  <small>Daily Challenge Tracker</small>
+                </span>
+              </a>
+              <div class="map-item muted">
+                <span class="dot slate"></span>
+                <span>
+                  <strong>Next project</strong>
+                  <small>Reserved for the next useful thing</small>
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="projects" id="projects" aria-labelledby="projects-title">
+          <div class="section-heading">
+            <p class="eyebrow">Launch points</p>
+            <h2 id="projects-title">Projects</h2>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <div>
+                <p class="project-kicker">Private app</p>
+                <h3>Daily Challenge Tracker</h3>
+                <p>
+                  A group accountability app for dated challenge rounds, daily
+                  check-ins, and pledge tracking when someone misses a day.
+                </p>
+              </div>
+              <div class="card-footer">
+                <span class="status-pill">Vercel + Supabase</span>
+                <a href="https://challenge.jakesadie.com">Open app</a>
+              </div>
+            </article>
+
+            <article class="project-card subdued">
+              <div>
+                <p class="project-kicker">Coming later</p>
+                <h3>Next web app</h3>
+                <p>
+                  This spot is ready for the next separate repo, separate deploy,
+                  and separate subdomain.
+                </p>
+              </div>
+              <div class="card-footer">
+                <span class="status-pill">Reserved</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
